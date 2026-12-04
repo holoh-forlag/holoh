@@ -8,4 +8,24 @@
     <image:image><image:loc>https://holoh.se/bilder/katatonin.jpg</image:loc></image:image>
     <image:image><image:loc>https://holoh.se/bilder/fran-pol-till-pol.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://holoh.se/stjarnhimmel-over-cafe-kokeb/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image><image:loc>https://holoh.se/bilder/stjarnhimmel-over-cafe-kokeb.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://holoh.se/intellektuell-funktionsnedsattning/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image><image:loc>https://holoh.se/bilder/intellektuell-funktionsnedsattning.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://holoh.se/katatonin/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image><image:loc>https://holoh.se/bilder/katatonin.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://holoh.se/fran-pol-till-pol/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image><image:loc>https://holoh.se/bilder/fran-pol-till-pol.jpg</image:loc></image:image>
+  </url>
 </urlset>
